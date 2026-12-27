@@ -10,7 +10,7 @@ Lenses I like to look through.
 
 ## Ladders
 
-- [Before writing any piece](ladders/before-writing-any-piece.md)
+- [Simple First](ladders/simple-first.md)
 - [Usability](ladders/usability.md)
 
 ## Criteria

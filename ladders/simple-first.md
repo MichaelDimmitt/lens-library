@@ -1,4 +1,4 @@
-# Before writing any piece
+# Simple First
 
 Before writing any piece, stop at the first rung that holds:
 
