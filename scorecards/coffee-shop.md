@@ -1,6 +1,8 @@
 # Coffee Shop
 
-For the same list without score columns, see [Coffee Shop List](coffee-shop-list.md).
+Things to think about for a coffee shop. Skip what doesn't apply. Score the ones you care about.
+
+For the same items as one nested outline, see [Coffee Shop Outline](coffee-shop-outline.md).
 
 Scored by:
 
@@ -22,6 +24,14 @@ Scored by:
 | 1.12 | bathrooms | |
 | 1.13 | drivethrough | |
 | 1.14 | inventory | |
+| 1.15 | service | |
+| 1.16 | speed / wait time | |
+| 1.17 | price | |
+| 1.18 | cleanliness | |
+| 1.19 | food | |
+| 1.20 | hours | |
+| 1.21 | parking | |
+| 1.22 | power outlets | |
 
 ## 2. Business perspective
 
@@ -35,6 +45,8 @@ Scored by:
 | 2.1.4 | rent | |
 | 2.1.5 | cash reserve | |
 | 2.1.6 | bookkeeping | |
+| 2.1.7 | sales | |
+| 2.1.8 | pricing | |
 
 ### 2.2 Team
 
@@ -80,6 +92,9 @@ Scored by:
 | 2.5.3 | equipment upkeep | |
 | 2.5.4 | permits and health rules | |
 | 2.5.5 | owner workload | |
+| 2.5.6 | suppliers | |
+| 2.5.7 | speed at busy times | |
+| 2.5.8 | safety and insurance | |
 
 ## 3. Random quirky things to add to a shop
 

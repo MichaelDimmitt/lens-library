@@ -25,7 +25,7 @@ The order of the rungs always matters. What you do with them depends on the ladd
 ## Scorecards
 
 - [Coffee Shop](scorecards/coffee-shop.md)
-- [Coffee Shop List](scorecards/coffee-shop-list.md): the same items as one nested list
+- [Coffee Shop Outline](scorecards/coffee-shop-outline.md): the same items as one nested outline, for things to think about
 - [Usability](scorecards/usability.md)
 
 ## Taxonomies
@@ -38,7 +38,7 @@ None yet.
 
 ## Competing versions
 
-Sometimes competing versions of a lens will sit alongside one another until there is feedback on which works better. For example, [Coffee Shop](scorecards/coffee-shop.md) and [Coffee Shop List](scorecards/coffee-shop-list.md) hold the same items in two formats.
+Sometimes competing versions of a lens will sit alongside one another until there is feedback on which works better. For example, [Coffee Shop](scorecards/coffee-shop.md) and [Coffee Shop Outline](scorecards/coffee-shop-outline.md) hold the same items in two formats.
 
 ## Adding one
 

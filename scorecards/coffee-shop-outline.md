@@ -1,4 +1,6 @@
-# Coffee Shop List
+# Coffee Shop Outline
+
+Things to think about for a coffee shop. Skip what doesn't apply. To score them, use [Coffee Shop](coffee-shop.md).
 
 1. Customer experience
    1. location
@@ -15,6 +17,14 @@
    12. bathrooms
    13. drivethrough
    14. inventory
+   15. service
+   16. speed / wait time
+   17. price
+   18. cleanliness
+   19. food
+   20. hours
+   21. parking
+   22. power outlets
 2. Business perspective
    1. Money
       1. payroll
@@ -23,6 +33,8 @@
       4. rent
       5. cash reserve
       6. bookkeeping
+      7. sales
+      8. pricing
    2. Team
       1. fair pay
       2. hiring
@@ -52,6 +64,9 @@
       3. equipment upkeep
       4. permits and health rules
       5. owner workload
+      6. suppliers
+      7. speed at busy times
+      8. safety and insurance
 3. Random quirky things to add to a shop
    1. pull up bar
    2. internet is not working button
@@ -63,4 +78,4 @@
 
 ## Source
 
-Same list as [Coffee Shop](coffee-shop.md), which has the sources.
+Same items as [Coffee Shop](coffee-shop.md), which has the sources.
