@@ -13,3 +13,5 @@ Before writing any piece, stop at the first rung that holds:
 ## Source
 
 Adapted from [DietrichGebert/ponytail, `assets/v5/ladder.png`](https://github.com/DietrichGebert/ponytail/blob/main/assets/v5/ladder.png)
+
+See also: [SavenkovIgor/railing](https://github.com/SavenkovIgor/railing), which has a similar list called "Simplicity First"
