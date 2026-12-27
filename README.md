@@ -25,6 +25,7 @@ The order of the rungs always matters. What you do with them depends on the ladd
 ## Scorecards
 
 - [Coffee Shop](scorecards/coffee-shop.md)
+- [Coffee Shop Business](scorecards/coffee-shop-business.md)
 
 ## Taxonomies
 
