@@ -4,14 +4,18 @@ Lenses I like to look through.
 
 | Folder | What goes in it | Does order matter? |
 | --- | --- | --- |
-| [`ladders/`](ladders/) | Ordered steps. Start at the first rung and stop at the one that holds. | Yes |
+| [`ladders/`](ladders/) | Ordered rungs. There is more than one way to use them, see [below](#ladders). | Yes |
 | [`criteria/`](criteria/) | Questions to judge something by. Ask all of them. | No |
 | [`taxonomies/`](taxonomies/) | Categories sorted into groups. | No, but nesting does |
 
 ## Ladders
 
-- [Simple First](ladders/simple-first.md)
-- [Usability](ladders/usability.md)
+The order of the rungs always matters. What you do with them depends on the ladder:
+
+| Way to use it | How it works | Ladder |
+| --- | --- | --- |
+| **Stop at the first match** | Start at rung 1 and stop at the first rung that holds. Skip the rest. | [Simple First](ladders/simple-first.md) |
+| **Work through in priority order** | Every rung counts, but earlier rungs come first. | [Usability](ladders/usability.md) |
 
 ## Criteria
 

@@ -7,6 +7,7 @@ What these words mean in the fields they come from. Many are used loosely, and s
 | If the thing is... | Call it a... | Folder |
 | --- | --- | --- |
 | Ordered checks where you stop at the first match | Ladder (formally, a decision list) | `ladders/` |
+| Qualities ranked by priority, where all of them count | Ladder | `ladders/` |
 | Unordered qualities to judge something by | Criteria, or quality attributes | `criteria/` |
 | Categories nested inside groups | Taxonomy | `taxonomies/` |
 | Concepts linked by many kinds of relationship | Ontology | none yet |
@@ -31,7 +32,10 @@ What these words mean in the fields they come from. Many are used loosely, and s
 | **Fast-and-frugal tree** | The same idea in decision science: ranked questions, one per level, each with a possible exit [7]. |
 | **Hierarchy of controls** | A well-known ranked list from workplace safety: eliminate, substitute, engineering controls, administrative controls, protective equipment. Options nearer the top are preferred [8]. |
 
-**Used here:** *ladder* means order matters and you stop at the first rung that holds.
+**Used here:** *ladder* means the order of the rungs matters. There are two ways to use one:
+
+- **Stop at the first match:** start at rung 1 and stop at the first rung that holds. This is a decision list.
+- **Work through in priority order:** every rung counts, but earlier rungs come first.
 
 ## Unordered things
 
@@ -41,7 +45,7 @@ What these words mean in the fields they come from. Many are used loosely, and s
 | **Quality attributes** | The software term for qualities used to evaluate a system, such as usability. Also called non-functional requirements [9]. |
 | **Rubric** | Criteria plus a description of each level of achievement and a way to score [10]. |
 
-**Used here:** *criteria* for a list where every question applies and none ends the search.
+**Used here:** *criteria* for a list where every question applies and none outranks another. Rank them and they become a ladder.
 
 ## Sorting things
 
