@@ -9,6 +9,7 @@ What these words mean in the fields they come from. Many are used loosely, and s
 | Ordered checks where you stop at the first match | Ladder (formally, a decision list) | `ladders/` |
 | Qualities ranked by priority, where all of them count | Ladder | `ladders/` |
 | Unordered qualities to judge something by | Criteria, or quality attributes | `criteria/` |
+| A ladder or criteria list with scores filled in | Scorecard | a way to use one, not a folder |
 | Categories nested inside groups | Taxonomy | `taxonomies/` |
 | Concepts linked by many kinds of relationship | Ontology | none yet |
 
@@ -47,6 +48,40 @@ What these words mean in the fields they come from. Many are used loosely, and s
 
 **Used here:** *criteria* for a list where every question applies and none outranks another. Rank them and they become a ladder.
 
+## Scoring things
+
+| Term | Meaning |
+| --- | --- |
+| **Scorecard** | A list of criteria with a score for each. The word is used loosely, from golf to credit checks [14]. |
+| **Weighted scoring** | Give each criterion a weight for how much it matters, multiply each score by its weight, and add them up. Formally, the weighted sum model [15]. |
+| **Decision matrix** | A grid of options against criteria, with a rating in each cell [16]. |
+| **Multiple-criteria decision analysis (MCDA)** | The field that studies decisions with several conflicting criteria [17]. |
+| **Analytic hierarchy process (AHP)** | A way to work out the weights by comparing criteria two at a time [18]. |
+| **Lexicographic ordering** | Strict priority: the top criterion decides, and the next one only breaks ties [19]. |
+| **Segmentation** | Dividing people into meaningful groups, for example by demographics, behavior or needs [20]. Each group can have its own weights. |
+
+**Ordered or not, a list can be scored.** What changes is how the scores combine:
+
+| List | How to combine the scores |
+| --- | --- |
+| Bullets (criteria) | Every score counts the same. |
+| Bullets with weights | Some scores count more. A high score can make up for a low one. |
+| Numbers (ladder) | Earlier rungs come first. In the strict version, a high score lower down never makes up for a low one above it. |
+
+**The order can change with the goal and the audience.** One UX scorecard method sets the importance of each quality by product: in games, desirability usually matters more than value, and in enterprise software it is usually the other way around [21]. The criteria stay the same and the order or weights move.
+
+### Scoring when you are unsure
+
+| Term | Meaning |
+| --- | --- |
+| **Fuzzy set** | A set where membership is a matter of degree, from 0 to 1, instead of yes or no [22]. |
+| **Intuitionistic fuzzy set** | Gives two numbers: how much something belongs and how much it does not. They can add up to at most 1, and any gap is hesitation [22]. |
+| **Pythagorean fuzzy set** | The same two numbers with a looser limit: their *squares* can add up to at most 1. The name comes from the resemblance to the Pythagorean theorem [22]. |
+
+For example, a reviewer rates "Is it learnable?" as 0.6 yes and 0.7 no. That adds up to 1.3, so an intuitionistic fuzzy set can't hold it. The squares add up to 0.36 + 0.49 = 0.85, so a Pythagorean fuzzy set can. It leaves room for mixed or conflicting opinions that a single score would hide.
+
+**Used here:** *scorecard* means a ladder or criteria list with scores filled in. The list is the lens, and the scorecard is one use of it, for one thing and one audience.
+
 ## Sorting things
 
 | Term | Meaning |
@@ -78,3 +113,12 @@ What these words mean in the fields they come from. Many are used loosely, and s
 11. [ISKO Encyclopedia of Knowledge Organization, Classification](https://www.isko.org/cyclo/classification), which discusses Jacob (2004) on categorization and Marradi (1990) on typology
 12. [Nielsen Norman Group, Taxonomy 101](https://www.nngroup.com/articles/taxonomy-101/)
 13. [Wikipedia, Chart of accounts](https://en.wikipedia.org/wiki/Chart_of_accounts)
+14. [Wikipedia, Scorecard](https://en.wikipedia.org/wiki/Scorecard)
+15. [Wikipedia, Weighted sum model](https://en.wikipedia.org/wiki/Weighted_sum_model)
+16. [Wikipedia, Decision matrix](https://en.wikipedia.org/wiki/Decision_matrix)
+17. [Wikipedia, Multiple-criteria decision analysis](https://en.wikipedia.org/wiki/Multiple-criteria_decision_analysis)
+18. [Wikipedia, Analytic hierarchy process](https://en.wikipedia.org/wiki/Analytic_hierarchy_process)
+19. [Wikipedia, Lexicographic preferences](https://en.wikipedia.org/wiki/Lexicographic_preferences)
+20. [Wikipedia, Market segmentation](https://en.wikipedia.org/wiki/Market_segmentation)
+21. [UXmatters, The Four Elements of User Experience, Part IV](https://www.uxmatters.com/mt/archives/2013/11/more-than-usability-the-four-elements-of-user-experience-part-iv.php)
+22. [Wikipedia, Fuzzy set](https://en.wikipedia.org/wiki/Fuzzy_set)
