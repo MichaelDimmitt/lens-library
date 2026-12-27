@@ -6,6 +6,7 @@ Lenses I like to look through.
 | --- | --- | --- |
 | [`ladders/`](ladders/) | Ordered rungs. There is more than one way to use them, see [below](#ladders). | Yes |
 | [`criteria/`](criteria/) | Questions to judge something by. Ask all of them. | No |
+| [`scorecards/`](scorecards/) | Things to score, with a place for each score. | Depends on your goal |
 | [`taxonomies/`](taxonomies/) | Categories sorted into groups. | No, but nesting does |
 
 ## Ladders
@@ -20,6 +21,10 @@ The order of the rungs always matters. What you do with them depends on the ladd
 ## Criteria
 
 - [Usability](criteria/usability.md)
+
+## Scorecards
+
+- [Coffee Shop](scorecards/coffee-shop.md)
 
 ## Taxonomies
 

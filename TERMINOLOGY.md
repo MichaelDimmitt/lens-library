@@ -9,7 +9,7 @@ What these words mean in the fields they come from. Many are used loosely, and s
 | Ordered checks where you stop at the first match | Ladder (formally, a decision list) | `ladders/` |
 | Qualities ranked by priority, where all of them count | Ladder | `ladders/` |
 | Unordered qualities to judge something by | Criteria, or quality attributes | `criteria/` |
-| A ladder or criteria list with scores filled in | Scorecard | a way to use one, not a folder |
+| A list made to be scored | Scorecard | `scorecards/` |
 | Categories nested inside groups | Taxonomy | `taxonomies/` |
 | Concepts linked by many kinds of relationship | Ontology | none yet |
 
@@ -80,7 +80,7 @@ What these words mean in the fields they come from. Many are used loosely, and s
 
 For example, a reviewer rates "Is it learnable?" as 0.6 yes and 0.7 no. That adds up to 1.3, so an intuitionistic fuzzy set can't hold it. The squares add up to 0.36 + 0.49 = 0.85, so a Pythagorean fuzzy set can. It leaves room for mixed or conflicting opinions that a single score would hide.
 
-**Used here:** *scorecard* means a ladder or criteria list with scores filled in. The list is the lens, and the scorecard is one use of it, for one thing and one audience.
+**Used here:** *scorecard* means a list made to be scored, with a place for each score. Fill in a copy for each thing you're judging. A ladder or criteria list can be turned into one by adding scores.
 
 ## Sorting things
 
