@@ -25,7 +25,8 @@ The order of the rungs always matters. What you do with them depends on the ladd
 ## Scorecards
 
 - [Coffee Shop](scorecards/coffee-shop.md)
-- [Coffee Shop Business](scorecards/coffee-shop-business.md)
+- [Coffee Shop List](scorecards/coffee-shop-list.md): the same items as one nested list
+- [Usability](scorecards/usability.md)
 
 ## Taxonomies
 
@@ -34,6 +35,10 @@ None yet.
 ## Terminology
 
 [TERMINOLOGY.md](TERMINOLOGY.md) covers what these words mean in the fields they come from, and why the folders have these names.
+
+## Competing versions
+
+Sometimes competing versions of a lens will sit alongside one another until there is feedback on which works better. For example, [Coffee Shop](scorecards/coffee-shop.md) and [Coffee Shop List](scorecards/coffee-shop-list.md) hold the same items in two formats.
 
 ## Adding one
 
