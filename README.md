@@ -1,4 +1,4 @@
-# Lenses
+# Lens Library
 
 Lenses I like to look through.
 
@@ -43,3 +43,9 @@ Sometimes competing versions of a lens will sit alongside one another until ther
 ## Adding one
 
 One Markdown file per lens, in the folder that fits. Put it down plainly. If it came from somewhere, end the file with a `## Source` section.
+
+## Name
+
+*Lens Library*, because it is a collection to pick from, with room to grow.
+
+The alternate was *Thinking Lenses*. It says more clearly what the lenses are for, and doesn't sound like cameras or a code library. It was passed over because *library* feels larger.
