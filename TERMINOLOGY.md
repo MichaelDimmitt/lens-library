@@ -59,6 +59,8 @@ What these words mean in the fields they come from. Many are used loosely, and s
 | **Analytic hierarchy process (AHP)** | A way to work out the weights by comparing criteria two at a time [18]. |
 | **Lexicographic ordering** | Strict priority: the top criterion decides, and the next one only breaks ties [19]. |
 | **Segmentation** | Dividing people into meaningful groups, for example by demographics, behavior or needs [20]. Each group can have its own weights. |
+| **Self-assessment** | Scoring yourself, or something of your own. |
+| **Multi-rater feedback** | Collecting ratings of the same thing from several viewpoints, including your own. Also called 360-degree feedback, and mostly used for employee reviews [23]. |
 
 **Ordered or not, a list can be scored.** What changes is how the scores combine:
 
@@ -80,7 +82,7 @@ What these words mean in the fields they come from. Many are used loosely, and s
 
 For example, a reviewer rates "Is it learnable?" as 0.6 yes and 0.7 no. That adds up to 1.3, so an intuitionistic fuzzy set can't hold it. The squares add up to 0.36 + 0.49 = 0.85, so a Pythagorean fuzzy set can. It leaves room for mixed or conflicting opinions that a single score would hide.
 
-**Used here:** *scorecard* means a list made to be scored, with a place for each score. Fill in a copy for each thing you're judging. A ladder or criteria list can be turned into one by adding scores.
+**Used here:** *scorecard* means a list made to be scored, with a place for each score. Fill in a copy for each thing you're judging, and say who scored it. The same scorecard can be filled in from different viewpoints: a customer can score their own visit to a coffee shop, and the owner can score the experience their shop gives. The gap between the two is worth a look. A ladder or criteria list can be turned into one by adding scores.
 
 ## Sorting things
 
@@ -122,3 +124,4 @@ For example, a reviewer rates "Is it learnable?" as 0.6 yes and 0.7 no. That add
 20. [Wikipedia, Market segmentation](https://en.wikipedia.org/wiki/Market_segmentation)
 21. [UXmatters, The Four Elements of User Experience, Part IV](https://www.uxmatters.com/mt/archives/2013/11/more-than-usability-the-four-elements-of-user-experience-part-iv.php)
 22. [Wikipedia, Fuzzy set](https://en.wikipedia.org/wiki/Fuzzy_set)
+23. [Wikipedia, 360-degree feedback](https://en.wikipedia.org/wiki/360-degree_feedback)

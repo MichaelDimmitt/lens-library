@@ -2,6 +2,8 @@
 
 Customer experience.
 
+Scored by:
+
 | # | Characteristic | Score |
 | --- | --- | --- |
 | 1 | location | |
