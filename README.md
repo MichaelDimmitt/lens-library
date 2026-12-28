@@ -30,7 +30,7 @@ The order of the rungs always matters. What you do with them depends on the ladd
 
 ## Taxonomies
 
-None yet.
+- [Transactions](taxonomies/transactions.md)
 
 ## Terminology
 
